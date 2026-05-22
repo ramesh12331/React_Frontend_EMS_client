@@ -10,7 +10,7 @@ import Leave from './pages/Leave'
 import Payslips from './pages/Payslips'
 import Settings from './pages/Settings'
 import PrintPaySlip from './pages/PrintPaySlip'
-import LoginForm from './components/LoginForm'
+import LoginForm from './components/LoginForm';
 
 
 const App = () => {
